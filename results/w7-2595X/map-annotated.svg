@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 924 840" width="924" height="840" role="img" aria-labelledby="t d">
+<title id="t">Xeon w7-2595X physical core map</title>
+<desc id="d">Grid of 7 columns by 6 rows showing where each of the 26 active cores sits on the die, with fused-off cores, memory controllers and I/O tiles.</desc>
+<style>
+  text { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif; fill: #161b26; }
+  .bg { fill: #f6f7f9; }
+  .title { font-size: 22px; font-weight: 700; }
+  .sub, .axis, .note, .lg { font-size: 13px; fill: #5d6675; }
+  .axis { font-size: 12px; letter-spacing: .04em; }
+  .core { fill: #dbe8fe; stroke: #2f6fe4; stroke-width: 1.5; }
+  .num { font-size: 30px; font-weight: 700; fill: #173a8a; text-anchor: middle; }
+  .cpu { font-size: 12px; fill: #2c4f9e; text-anchor: middle; }
+  .off { fill: url(#hatch); stroke: #a3abb8; stroke-width: 1.2; stroke-dasharray: 5 4; }
+  .mc { fill: #fdf0c4; stroke: #c9780a; stroke-width: 1.5; }
+  .mcq { fill: none; stroke: #c9780a; stroke-width: 1.5; stroke-dasharray: 5 4; }
+  .io { fill: #e9ecf1; stroke: #a3abb8; stroke-width: 1.2; stroke-dasharray: 5 4; }
+  .big { font-size: 18px; font-weight: 600; text-anchor: middle; }
+  .small { font-size: 11px; text-anchor: middle; }
+  .t-off, .t-io { fill: #5d6675; }
+  .t-mc { fill: #8a4b06; }
+  .hl { stroke: #c5cbd6; stroke-width: 2; }
+  @media (prefers-color-scheme: dark) {
+    text { fill: #e7eaf0; }
+    .bg { fill: #0f1319; }
+    .sub, .axis, .note, .lg, .t-off, .t-io { fill: #98a1b0; }
+    .core { fill: #1c3558; stroke: #62a3fb; }
+    .num { fill: #dce9ff; }
+    .cpu { fill: #a9c6f5; }
+    .off, .io { stroke: #566070; }
+    .io { fill: #1b212b; }
+    .mc { fill: #3a2d10; stroke: #f0a020; }
+    .mcq { stroke: #f0a020; }
+    .t-mc { fill: #fbd277; }
+    .hl { stroke: #343d4b; }
+  }
+</style>
+<defs><pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line class="hl" x1="0" y1="0" x2="0" y2="9"/></pattern></defs>
+<rect class="bg" width="924" height="840"/>
+<text class="title" x="96" y="46">Xeon w7-2595X — physical core map</text>
+<text class="sub" x="96" y="70">Sapphire Rapids, 26 of 34 cores active. Large number = core; below it, its two Linux CPUs (hyperthreads).</text>
+<text class="axis" x="80" y="150" text-anchor="end">ROW 5</text>
+<rect class="io" x="96" y="104" width="104" height="84" rx="8"/>
+<text class="big t-io" x="148" y="152">I/O</text>
+<rect class="io" x="210" y="104" width="104" height="84" rx="8"/>
+<text class="big t-io" x="262" y="152">I/O</text>
+<rect class="io" x="324" y="104" width="104" height="84" rx="8"/>
+<text class="big t-io" x="376" y="152">I/O</text>
+<rect class="core" x="438" y="104" width="104" height="84" rx="8"/>
+<text class="num" x="490" y="148">12</text>
+<text class="cpu" x="490" y="170">cpu 12 · 38</text>
+<rect class="io" x="552" y="104" width="104" height="84" rx="8"/>
+<text class="big t-io" x="604" y="152">I/O</text>
+<rect class="core" x="666" y="104" width="104" height="84" rx="8"/>
+<text class="num" x="718" y="148">24</text>
+<text class="cpu" x="718" y="170">cpu 24 · 50</text>
+<rect class="core" x="780" y="104" width="104" height="84" rx="8"/>
+<text class="num" x="832" y="148">25</text>
+<text class="cpu" x="832" y="170">cpu 25 · 51</text>
+<text class="axis" x="80" y="244" text-anchor="end">ROW 4</text>
+<rect class="mcq" x="96" y="198" width="104" height="84" rx="8"/>
+<text class="big t-mc" x="148" y="238">MC</text>
+<text class="small t-mc" x="148" y="258">unused</text>
+<rect class="core" x="210" y="198" width="104" height="84" rx="8"/>
+<text class="num" x="262" y="242">10</text>
+<text class="cpu" x="262" y="264">cpu 10 · 36</text>
+<rect class="core" x="324" y="198" width="104" height="84" rx="8"/>
+<text class="num" x="376" y="242">11</text>
+<text class="cpu" x="376" y="264">cpu 11 · 37</text>
+<rect class="off" x="438" y="198" width="104" height="84" rx="8"/>
+<text class="big t-off" x="490" y="238">off</text>
+<text class="small t-off" x="490" y="258">fused-off core</text>
+<rect class="core" x="552" y="198" width="104" height="84" rx="8"/>
+<text class="num" x="604" y="242">23</text>
+<text class="cpu" x="604" y="264">cpu 23 · 49</text>
+<rect class="off" x="666" y="198" width="104" height="84" rx="8"/>
+<text class="big t-off" x="718" y="238">off</text>
+<text class="small t-off" x="718" y="258">fused-off core</text>
+<rect class="mcq" x="780" y="198" width="104" height="84" rx="8"/>
+<text class="big t-mc" x="832" y="238">MC</text>
+<text class="small t-mc" x="832" y="258">unused</text>
+<text class="axis" x="80" y="338" text-anchor="end">ROW 3</text>
+<rect class="core" x="96" y="292" width="104" height="84" rx="8"/>
+<text class="num" x="148" y="336">6</text>
+<text class="cpu" x="148" y="358">cpu 6 · 32</text>
+<rect class="core" x="210" y="292" width="104" height="84" rx="8"/>
+<text class="num" x="262" y="336">7</text>
+<text class="cpu" x="262" y="358">cpu 7 · 33</text>
+<rect class="core" x="324" y="292" width="104" height="84" rx="8"/>
+<text class="num" x="376" y="336">8</text>
+<text class="cpu" x="376" y="358">cpu 8 · 34</text>
+<rect class="core" x="438" y="292" width="104" height="84" rx="8"/>
+<text class="num" x="490" y="336">9</text>
+<text class="cpu" x="490" y="358">cpu 9 · 35</text>
+<rect class="core" x="552" y="292" width="104" height="84" rx="8"/>
+<text class="num" x="604" y="336">20</text>
+<text class="cpu" x="604" y="358">cpu 20 · 46</text>
+<rect class="core" x="666" y="292" width="104" height="84" rx="8"/>
+<text class="num" x="718" y="336">21</text>
+<text class="cpu" x="718" y="358">cpu 21 · 47</text>
+<rect class="core" x="780" y="292" width="104" height="84" rx="8"/>
+<text class="num" x="832" y="336">22</text>
+<text class="cpu" x="832" y="358">cpu 22 · 48</text>
+<text class="axis" x="80" y="432" text-anchor="end">ROW 2</text>
+<rect class="core" x="96" y="386" width="104" height="84" rx="8"/>
+<text class="num" x="148" y="430">3</text>
+<text class="cpu" x="148" y="452">cpu 3 · 29</text>
+<rect class="core" x="210" y="386" width="104" height="84" rx="8"/>
+<text class="num" x="262" y="430">4</text>
+<text class="cpu" x="262" y="452">cpu 4 · 30</text>
+<rect class="off" x="324" y="386" width="104" height="84" rx="8"/>
+<text class="big t-off" x="376" y="426">off</text>
+<text class="small t-off" x="376" y="446">fused-off core</text>
+<rect class="core" x="438" y="386" width="104" height="84" rx="8"/>
+<text class="num" x="490" y="430">5</text>
+<text class="cpu" x="490" y="452">cpu 5 · 31</text>
+<rect class="core" x="552" y="386" width="104" height="84" rx="8"/>
+<text class="num" x="604" y="430">17</text>
+<text class="cpu" x="604" y="452">cpu 17 · 43</text>
+<rect class="core" x="666" y="386" width="104" height="84" rx="8"/>
+<text class="num" x="718" y="430">18</text>
+<text class="cpu" x="718" y="452">cpu 18 · 44</text>
+<rect class="core" x="780" y="386" width="104" height="84" rx="8"/>
+<text class="num" x="832" y="430">19</text>
+<text class="cpu" x="832" y="452">cpu 19 · 45</text>
+<text class="axis" x="80" y="526" text-anchor="end">ROW 1</text>
+<rect class="mc" x="96" y="480" width="104" height="84" rx="8"/>
+<text class="big t-mc" x="148" y="520">MC</text>
+<text class="small t-mc" x="148" y="540">memory ctrl</text>
+<rect class="off" x="210" y="480" width="104" height="84" rx="8"/>
+<text class="big t-off" x="262" y="520">off</text>
+<text class="small t-off" x="262" y="540">fused-off core</text>
+<rect class="core" x="324" y="480" width="104" height="84" rx="8"/>
+<text class="num" x="376" y="524">2</text>
+<text class="cpu" x="376" y="546">cpu 2 · 28</text>
+<rect class="core" x="438" y="480" width="104" height="84" rx="8"/>
+<text class="num" x="490" y="524">15</text>
+<text class="cpu" x="490" y="546">cpu 15 · 41</text>
+<rect class="core" x="552" y="480" width="104" height="84" rx="8"/>
+<text class="num" x="604" y="524">16</text>
+<text class="cpu" x="604" y="546">cpu 16 · 42</text>
+<rect class="off" x="666" y="480" width="104" height="84" rx="8"/>
+<text class="big t-off" x="718" y="520">off</text>
+<text class="small t-off" x="718" y="540">fused-off core</text>
+<rect class="mc" x="780" y="480" width="104" height="84" rx="8"/>
+<text class="big t-mc" x="832" y="520">MC</text>
+<text class="small t-mc" x="832" y="540">memory ctrl</text>
+<text class="axis" x="80" y="620" text-anchor="end">ROW 0</text>
+<rect class="core" x="96" y="574" width="104" height="84" rx="8"/>
+<text class="num" x="148" y="618">0</text>
+<text class="cpu" x="148" y="640">cpu 0 · 26</text>
+<rect class="off" x="210" y="574" width="104" height="84" rx="8"/>
+<text class="big t-off" x="262" y="614">off</text>
+<text class="small t-off" x="262" y="634">fused-off core</text>
+<rect class="core" x="324" y="574" width="104" height="84" rx="8"/>
+<text class="num" x="376" y="618">1</text>
+<text class="cpu" x="376" y="640">cpu 1 · 27</text>
+<rect class="off" x="438" y="574" width="104" height="84" rx="8"/>
+<text class="big t-off" x="490" y="614">off</text>
+<text class="small t-off" x="490" y="634">fused-off core</text>
+<rect class="core" x="552" y="574" width="104" height="84" rx="8"/>
+<text class="num" x="604" y="618">13</text>
+<text class="cpu" x="604" y="640">cpu 13 · 39</text>
+<rect class="off" x="666" y="574" width="104" height="84" rx="8"/>
+<text class="big t-off" x="718" y="614">off</text>
+<text class="small t-off" x="718" y="634">fused-off core</text>
+<rect class="core" x="780" y="574" width="104" height="84" rx="8"/>
+<text class="num" x="832" y="618">14</text>
+<text class="cpu" x="832" y="640">cpu 14 · 40</text>
+<text class="axis" x="148" y="682" text-anchor="middle">COL 0</text>
+<text class="axis" x="262" y="682" text-anchor="middle">COL 1</text>
+<text class="axis" x="376" y="682" text-anchor="middle">COL 2</text>
+<text class="axis" x="490" y="682" text-anchor="middle">COL 3</text>
+<text class="axis" x="604" y="682" text-anchor="middle">COL 4</text>
+<text class="axis" x="718" y="682" text-anchor="middle">COL 5</text>
+<text class="axis" x="832" y="682" text-anchor="middle">COL 6</text>
+<rect class="core" x="96" y="716" width="26" height="18" rx="8"/>
+<text class="lg" x="132" y="729.5">Active core (measured)</text>
+<rect class="off" x="346" y="716" width="26" height="18" rx="8"/>
+<text class="lg" x="382" y="729.5">Fused-off core (inferred)</text>
+<rect class="io" x="616" y="716" width="26" height="18" rx="8"/>
+<text class="lg" x="652" y="729.5">I/O tile (inferred)</text>
+<rect class="mc" x="96" y="746" width="26" height="18" rx="8"/>
+<text class="lg" x="132" y="759.5">Memory controller in use (measured)</text>
+<rect class="mcq" x="426" y="746" width="26" height="18" rx="8"/>
+<text class="lg" x="462" y="759.5">Memory controller, unused (inferred)</text>
+<text class="note" x="96" y="792">Positions measured from mesh traffic counters on an idle machine. Row 0 is the “down” end in Intel’s counter labels;</text>
+<text class="note" x="96" y="811">left/right is arbitrary. Row 5 is the I/O edge of the die; memory controllers sit on the left and right edges.</text>
+</svg>
